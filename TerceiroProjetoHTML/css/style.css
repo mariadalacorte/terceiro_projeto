@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nome1{
+    color:rgb(102, 76, 43);
+    background-color: antiquewhite;
+    padding: 10px;
+    font-size: 40px;
+    margin-block: 30px;
+    text-align: center;
+}
+.nome2{
+    color:rgb(102, 76, 43);
+    font-size: 20px;
+}
+.nome3{
+    color:rgb(102, 76, 43);
+}
+.nome4{
+    color:rgb(102, 76, 43);
+}
+.nome5{
+    color:rgb(102, 76, 43);
+}
+.nome6{
+    color:rgb(102, 76, 43);
+}
